@@ -8,7 +8,7 @@ import { useSEO } from '../hooks/useSEO';
 
 export function Home() {
   useSEO({
-    title: 'LIKS Hospitality Academy — Master the Art of Exceptional Service | Kigali, Rwanda',
+    title: 'LIKS Hospitality Academy | Master the Art of Exceptional Service | Kigali, Rwanda',
     description: 'LIKS Hospitality Academy in Kigali, Rwanda offers world-class training in restaurant operations, barista skills, mixology, food & beverage service, and hospitality leadership. 95% job placement rate.',
     canonicalPath: '/',
   });
@@ -118,7 +118,7 @@ export function Home() {
               <p className="font-body text-brand-ink/80 text-lg leading-relaxed mb-8 max-w-xl">
                 Join our practical, industry-focused training in Professional
                 Barista, Bartending &amp; Mixology, and Customer Service
-                Excellence. Places are limited — register today to secure
+                Excellence. Places are limited, so register today to secure
                 your spot.
               </p>
               <Button href="/register" className="inline-flex items-center gap-2">
@@ -130,7 +130,7 @@ export function Home() {
               <Link to="/register" className="block max-w-md mx-auto lg:ml-auto rounded-3xl overflow-hidden shadow-soft-lg group">
                 <img
                   src="/intake-dec-jan.jpeg"
-                  alt="LIKS Hospitality Academy December / January intake now open — Professional Barista, Bartending & Mixology, Customer Service Excellence"
+                  alt="LIKS Hospitality Academy December / January intake now open: Professional Barista, Bartending & Mixology, Customer Service Excellence"
                   width={1169}
                   height={1280}
                   className="w-full h-auto transition-transform duration-700 group-hover:scale-[1.02]"
@@ -169,7 +169,7 @@ export function Home() {
               <div className="space-y-6 font-body text-brand-ink/80 text-lg leading-relaxed">
                 <p>
                   At LIKS Hospitality Academy, we believe that true hospitality
-                  is an art form—a delicate, invisible choreography of
+                  is an art form: a delicate, invisible choreography of
                   precision, warmth, and profound anticipation. It is the
                   ability to make every guest feel entirely seen and
                   effortlessly cared for.
@@ -216,7 +216,7 @@ export function Home() {
               letting them be themselves."
             </blockquote>
             <p className="font-button text-sm tracking-widest uppercase text-brand-secondary mb-6">
-              — Danny Meyer
+              Danny Meyer
             </p>
             <div className="w-16 h-[1px] bg-brand-secondary/50 mx-auto" />
           </AnimatedSection>
@@ -259,7 +259,7 @@ export function Home() {
               {
                 icon: <Briefcase className="w-8 h-8 mb-6 text-brand-accent" />,
                 title: 'Internship & Job Placement',
-                desc: 'With over two decades of trusted industry partnerships, we place students in structured internships at top hotels, restaurants, and hospitality brands — with a 95% post-graduation job placement rate.',
+                desc: 'With over two decades of trusted industry partnerships, we place students in structured internships at top hotels, restaurants, and hospitality brands, with a 95% post-graduation job placement rate.',
               },
             ].map((feature, idx) => (
               <AnimatedSection
@@ -294,8 +294,8 @@ export function Home() {
                 Pricing
               </h2>
               <p className="font-body text-brand-accent text-lg leading-relaxed mb-8">
-                Transparent, flexible pricing across our 3 available courses —
-                choose the combination that fits your goals.
+                Transparent, flexible pricing across our 3 available courses.
+                Choose the combination that fits your goals.
               </p>
 
               {/* Pricing tiers */}

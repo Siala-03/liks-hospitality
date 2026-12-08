@@ -95,7 +95,7 @@ export function About() {
               make people feel while you're doing it."
             </blockquote>
             <p className="font-button text-sm tracking-widest uppercase text-brand-secondary">
-              — The LIKS Philosophy
+              The LIKS Philosophy
             </p>
             <div className="w-16 h-[1px] bg-brand-secondary/50 mx-auto mt-10" />
           </div>
@@ -124,7 +124,7 @@ export function About() {
                 <p>
                   At LIKS, our philosophy is rooted in the fundamental belief
                   that exceptional service cannot simply be memorized from a
-                  manual—it must be embodied. We focus intensely on developing
+                  manual. It must be embodied. We focus intensely on developing
                   the intuition, empathy, and meticulous attention to detail
                   that distinguish a merely good experience from an
                   unforgettable one.
@@ -200,7 +200,7 @@ export function About() {
                 training ground.
               </p>
               <p>
-                Here, students do not just study hospitality—they live it,
+                Here, students do not just study hospitality. They live it,
                 breathing in the standards of excellence that will define their
                 future careers on the global stage.
               </p>

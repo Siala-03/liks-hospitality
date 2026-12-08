@@ -8,7 +8,7 @@ import { useSEO } from '../hooks/useSEO';
 
 export function CoursesIndex() {
   useSEO({
-    title: 'Hospitality Training Programmes | LIKS Academy — Kigali, Rwanda',
+    title: 'Hospitality Training Programmes | LIKS Academy | Kigali, Rwanda',
     description: 'Explore 7 world-class hospitality programmes at LIKS Academy: restaurant operations, professional barista, mixology, café operations, food & beverage service, and hospitality leadership.',
     canonicalPath: '/courses',
   });

@@ -6,7 +6,7 @@ import { Button } from '../components/ui/Button';
 import { useSEO } from '../hooks/useSEO';
 export function CareerPathways() {
   useSEO({
-    title: 'Hospitality Career Pathways | LIKS Academy — Kigali, Rwanda',
+    title: 'Hospitality Career Pathways | LIKS Academy | Kigali, Rwanda',
     description: 'Discover the career opportunities open to LIKS graduates: hotel management, restaurant operations, specialty coffee, luxury mixology, café ownership, and more across East Africa and globally.',
     canonicalPath: '/career-pathways',
   });
@@ -115,14 +115,14 @@ export function CareerPathways() {
               </h2>
               <div className="space-y-6 font-body text-brand-accent text-lg leading-relaxed">
                 <p>
-                  At LIKS, we don't just train you — we place you. Built on
+                  At LIKS, we don't just train you. We place you. Built on
                   over two decades of trusted industry partnerships, our
                   placement programme connects every student with structured
                   internships at leading hospitality establishments.
                 </p>
                 <p>
                   These are not observation programmes. You will work alongside
-                  seasoned professionals in real service environments — refining
+                  seasoned professionals in real service environments, refining
                   your craft, building your professional network, and proving
                   your readiness for a career at the highest level.
                 </p>
@@ -197,7 +197,7 @@ export function CareerPathways() {
               </h2>
               <p className="font-body text-brand-accent text-lg leading-relaxed">
                 Industry internships transform classroom knowledge into
-                professional instinct — the difference between knowing what to
+                professional instinct. It is the difference between knowing what to
                 do and doing it under pressure with grace.
               </p>
             </AnimatedSection>

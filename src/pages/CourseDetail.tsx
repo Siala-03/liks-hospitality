@@ -20,7 +20,7 @@ export function CourseDetail() {
   const course = courses.find((c) => c.slug === slug);
 
   useSEO({
-    title: course ? `${course.title} | LIKS Hospitality Academy — Kigali` : 'Programme | LIKS Hospitality Academy',
+    title: course ? `${course.title} | LIKS Hospitality Academy | Kigali` : 'Programme | LIKS Hospitality Academy',
     description: course ? `${course.shortDescription} ${course.duration} programme at LIKS Hospitality Academy, Kigali. ${course.certification}.` : '',
     canonicalPath: course ? `/courses/${course.slug}` : '/courses',
   });

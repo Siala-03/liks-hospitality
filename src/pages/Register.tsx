@@ -7,7 +7,7 @@ import { useSEO } from '../hooks/useSEO';
 
 export function Register() {
   useSEO({
-    title: 'Register Your Interest | LIKS Hospitality Academy — Kigali',
+    title: 'Register Your Interest | LIKS Hospitality Academy | Kigali',
     description: 'Secure your place at LIKS Hospitality Academy in Kigali, Rwanda. Register your interest for our next intake and start your journey in world-class luxury hospitality.',
     canonicalPath: '/register',
   });
@@ -70,7 +70,7 @@ export function Register() {
               <div className="mt-10 max-w-md rounded-3xl overflow-hidden shadow-soft-lg">
                 <img
                   src="/intake-dec-jan.jpeg"
-                  alt="LIKS Hospitality Academy December / January intake now open — Professional Barista, Bartending & Mixology, Customer Service Excellence"
+                  alt="LIKS Hospitality Academy December / January intake now open: Professional Barista, Bartending & Mixology, Customer Service Excellence"
                   width={1169}
                   height={1280}
                   className="w-full h-auto"
@@ -222,7 +222,7 @@ export function Register() {
                       accept=".pdf,.doc,.docx"
                       className="w-full bg-brand-bg border border-brand-accent/50 rounded-xl px-4 py-3 focus:outline-none focus:border-brand-primary transition-colors text-brand-ink/70 text-sm file:mr-4 file:py-1 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-button file:bg-brand-primary file:text-brand-bg hover:file:bg-brand-ink cursor-pointer"
                     />
-                    <p className="text-xs text-brand-ink/40 font-body">PDF, DOC or DOCX — max 5 MB</p>
+                    <p className="text-xs text-brand-ink/40 font-body">PDF, DOC or DOCX, max 5 MB</p>
                   </div>
 
                   {error && (

@@ -5,7 +5,7 @@ import { Button } from '../components/ui/Button';
 import { useSEO } from '../hooks/useSEO';
 export function Admissions() {
   useSEO({
-    title: 'Admissions | How to Apply to LIKS Hospitality Academy — Kigali',
+    title: 'Admissions | How to Apply to LIKS Hospitality Academy | Kigali',
     description: 'Ready to begin your hospitality career? Learn how to apply to LIKS Hospitality Academy in Kigali, Rwanda. Entry requirements, intake dates, and step-by-step application process.',
     canonicalPath: '/admissions',
   });
@@ -143,7 +143,7 @@ export function Admissions() {
                 <li className="flex items-start gap-4">
                   <span className="w-2 h-2 rounded-full bg-brand-primary mt-2.5 flex-shrink-0" />
                   <span>
-                    Proficiency in English — all courses are delivered in English.
+                    Proficiency in English. All courses are delivered in English.
                   </span>
                 </li>
                 <li className="flex items-start gap-4">

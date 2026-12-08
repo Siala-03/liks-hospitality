@@ -12,7 +12,7 @@ const faqs = [
 {
   question: 'Is prior hospitality experience required to enroll?',
   answer:
-  'For our foundational programmes, prior experience is not strictly required—what we seek is an undeniable passion for service and a commitment to excellence. However, advanced programmes, such as Hospitality Leadership, do require previous industry experience or relevant academic qualifications to ensure the cohort can engage with complex strategic material.'
+  'For our foundational programmes, prior experience is not strictly required. What we seek is an undeniable passion for service and a commitment to excellence. However, advanced programmes, such as Hospitality Leadership, do require previous industry experience or relevant academic qualifications to ensure the cohort can engage with complex strategic material.'
 },
 {
   question: 'Are LIKS certifications internationally recognized?',
@@ -32,12 +32,12 @@ const faqs = [
 {
   question: 'Will the academy assist with job placement after graduation?',
   answer:
-  'Absolutely. A core pillar of the LIKS philosophy is career trajectory. We are building a robust network of premium industry partners—from luxury hotels to fine dining groups—to facilitate exclusive internships and direct recruitment opportunities for our top-performing graduates.'
+  'Absolutely. A core pillar of the LIKS philosophy is career trajectory. We are building a robust network of premium industry partners, from luxury hotels to fine dining groups, to facilitate exclusive internships and direct recruitment opportunities for our top-performing graduates.'
 }];
 
 export function FAQs() {
   useSEO({
-    title: 'Frequently Asked Questions | LIKS Hospitality Academy — Kigali',
+    title: 'Frequently Asked Questions | LIKS Hospitality Academy | Kigali',
     description: 'Get answers to common questions about LIKS Hospitality Academy: programmes, admissions requirements, certifications, English instruction, and job placement in Kigali, Rwanda.',
     canonicalPath: '/faqs',
   });
@@ -50,7 +50,7 @@ export function FAQs() {
         <div className="absolute inset-0 z-0">
           <img
             src="/rwanda city.jpg"
-            alt="Kigali city skyline, Rwanda — home of LIKS Hospitality Academy"
+            alt="Kigali city skyline, Rwanda, home of LIKS Hospitality Academy"
             className="w-full h-full object-cover" />
           
           <div className="absolute inset-0 bg-brand-ink/60 mix-blend-multiply" />
