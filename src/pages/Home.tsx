@@ -103,6 +103,45 @@ export function Home() {
         </div>
       </section>
 
+      {/* Dec / Jan Intake Announcement */}
+      <section className="py-16 md:py-20 bg-brand-bg">
+        <div className="max-w-8xl mx-auto px-6 md:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <AnimatedSection direction="right">
+              <span className="font-button text-brand-secondary tracking-widest uppercase text-sm mb-4 block">
+                Now Enrolling
+              </span>
+              <h2 className="font-display text-4xl md:text-5xl text-brand-primary leading-tight mb-6">
+                Dec / Jan Intake <br />
+                <span className="italic font-serifAlt">Now Open</span>
+              </h2>
+              <p className="font-body text-brand-ink/80 text-lg leading-relaxed mb-8 max-w-xl">
+                Join our practical, industry-focused training in Professional
+                Barista, Bartending &amp; Mixology, and Customer Service
+                Excellence. Places are limited — register today to secure
+                your spot.
+              </p>
+              <Button href="/register" className="inline-flex items-center gap-2">
+                Register Today <ArrowRight className="w-4 h-4" />
+              </Button>
+            </AnimatedSection>
+
+            <AnimatedSection direction="left" delay={0.2}>
+              <Link to="/register" className="block max-w-md mx-auto lg:ml-auto rounded-3xl overflow-hidden shadow-soft-lg group">
+                <img
+                  src="/intake-dec-jan.jpeg"
+                  alt="LIKS Hospitality Academy December / January intake now open — Professional Barista, Bartending & Mixology, Customer Service Excellence"
+                  width={1169}
+                  height={1280}
+                  className="w-full h-auto transition-transform duration-700 group-hover:scale-[1.02]"
+                  loading="lazy"
+                />
+              </Link>
+            </AnimatedSection>
+          </div>
+        </div>
+      </section>
+
       {/* Why Hospitality / Vision */}
       <section className="py-16 md:py-20 bg-brand-bg">
         <div className="max-w-8xl mx-auto px-6 md:px-12">
